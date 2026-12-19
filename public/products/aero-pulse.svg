@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560">
+ <defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8f7f1"/><stop offset="1" stop-color="#deded3"/></linearGradient>
+  <radialGradient id="spot"><stop stop-color="#fff" stop-opacity=".96"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <linearGradient id="upper" x1="0" y1="0" x2=".2" y2="1"><stop stop-color="#fcfcf8"/><stop offset=".44" stop-color="#d9dcd4"/><stop offset="1" stop-color="#aeb4aa"/></linearGradient>
+  <linearGradient id="quarter" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#485248"/><stop offset="1" stop-color="#202720"/></linearGradient>
+  <linearGradient id="sole" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fdfdf8"/><stop offset=".65" stop-color="#e2e4db"/><stop offset="1" stop-color="#aeb2a7"/></linearGradient>
+  <linearGradient id="rubber" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#383d35"/><stop offset="1" stop-color="#141713"/></linearGradient>
+  <pattern id="mesh" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><path d="M0 0V12M6 0V12" stroke="#788076" stroke-opacity=".25" stroke-width="1"/></pattern>
+  <filter id="blur" x="-30%" y="-100%" width="160%" height="300%"><feGaussianBlur stdDeviation="15"/></filter>
+ </defs>
+ <rect width="900" height="560" fill="url(#bg)"/><ellipse cx="460" cy="246" rx="355" ry="260" fill="url(#spot)"/>
+ <path d="M78 482H822" stroke="#c9c9bf" stroke-width="1"/><ellipse cx="459" cy="421" rx="325" ry="35" fill="#1d211b" opacity=".2" filter="url(#blur)"/>
+ <!-- outsole and sculpted midsole -->
+ <path d="M105 386Q210 394 307 389L508 374Q612 369 713 376Q776 382 796 400L784 423Q766 440 725 442L185 442Q118 439 93 416Q84 399 105 386Z" fill="url(#rubber)"/>
+ <path d="M94 376Q222 389 324 380L512 366Q650 359 766 373Q791 378 798 395L784 414Q631 410 495 423Q279 443 151 427Q103 420 91 400Z" fill="url(#sole)" stroke="#fff" stroke-width="3"/>
+ <path d="M96 399Q280 425 495 402Q653 384 790 395" fill="none" stroke="#bdc2b8" stroke-width="3"/>
+ <path d="M105 417Q296 438 494 416Q643 400 777 410" fill="none" stroke="#fff" stroke-opacity=".8" stroke-width="2"/>
+ <!-- upper -->
+ <path d="M99 365Q150 337 225 311L314 213Q344 181 371 196L475 298Q534 348 631 352L746 355Q783 361 789 386Q792 399 772 404Q657 397 490 418Q274 444 147 419Q106 411 91 390Q83 376 99 365Z" fill="url(#upper)" stroke="#fff" stroke-width="4"/>
+ <!-- heel counter and quarter overlays -->
+ <path d="M423 252Q446 273 477 302Q535 353 630 355L707 356Q694 379 663 393Q580 389 495 401L420 335Z" fill="url(#quarter)"/>
+ <path d="M682 354Q728 352 756 361Q779 367 781 386Q750 382 715 384L662 393Q682 375 682 354Z" fill="#d1d5ca" stroke="#fff" stroke-width="3"/>
+ <path d="M311 218Q343 187 367 201L428 260L399 322L333 292L277 319L234 306Z" fill="#f6f7f1" stroke="#c6cbc0" stroke-width="2"/>
+ <!-- breathable toe mesh and fine perforations -->
+ <path d="M111 364Q171 339 231 318L279 321Q245 372 205 400Q145 400 103 384Z" fill="#d7dbd2"/>
+ <path d="M111 364Q171 339 231 318L279 321Q245 372 205 400Q145 400 103 384Z" fill="url(#mesh)"/>
+ <g fill="#7c857a" opacity=".55"><circle cx="139" cy="365" r="2"/><circle cx="158" cy="357" r="2"/><circle cx="178" cy="350" r="2"/><circle cx="197" cy="343" r="2"/><circle cx="218" cy="337" r="2"/><circle cx="129" cy="378" r="2"/><circle cx="151" cy="373" r="2"/><circle cx="173" cy="366" r="2"/><circle cx="194" cy="358" r="2"/><circle cx="216" cy="352" r="2"/></g>
+ <!-- tongue, eyelets and crossed laces -->
+ <path d="M297 240Q319 203 342 196Q358 193 376 212L420 266L374 315L316 282Z" fill="#c3c9bf" stroke="#fff" stroke-width="3"/>
+ <path d="M306 250Q341 264 392 298M300 269Q337 282 382 309M318 231Q352 245 402 280M331 216Q362 231 410 265" fill="none" stroke="#fdfdf9" stroke-width="7" stroke-linecap="round"/>
+ <path d="M310 245L397 294M306 265L386 306M322 226L405 278M338 211L413 260" fill="none" stroke="#8b9388" stroke-opacity=".6" stroke-width="1.5"/>
+ <g fill="#454d44" stroke="#dfe2da" stroke-width="2"><circle cx="313" cy="246" r="5"/><circle cx="393" cy="293" r="5"/><circle cx="307" cy="266" r="5"/><circle cx="383" cy="307" r="5"/><circle cx="324" cy="226" r="5"/><circle cx="405" cy="278" r="5"/><circle cx="339" cy="212" r="5"/><circle cx="413" cy="260" r="5"/></g>
+ <!-- signature OTSUKI mark and clean stitched panels -->
+ <path d="M241 319Q297 289 355 310Q404 328 438 356Q394 347 357 356Q309 369 263 381Q248 356 241 319Z" fill="#c8ed4c"/>
+ <path d="M246 324Q301 297 353 316Q392 330 416 348" fill="none" stroke="#f7f8ed" stroke-width="3"/>
+ <path d="M109 388Q176 415 238 405M429 326Q470 368 489 398M485 313Q565 374 674 371" fill="none" stroke="#fff" stroke-opacity=".78" stroke-width="2" stroke-dasharray="2 5"/>
+ <circle cx="356" cy="339" r="19" fill="none" stroke="#283026" stroke-width="4"/><circle cx="356" cy="339" r="11" fill="none" stroke="#283026" stroke-width="2"/>
+ <path d="M528 365Q580 379 625 375" fill="none" stroke="#c8ed4c" stroke-width="4"/>
+ <text x="585" y="374" fill="#f9faf4" font-family="Arial,sans-serif" font-size="8" letter-spacing="2">OTSUKI</text>
+ <!-- top sheen -->
+ <path d="M106 364Q178 335 226 315M319 217Q345 188 367 199" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-opacity=".72"/>
+ <text x="52" y="54" fill="#63695f" font-family="Arial,sans-serif" font-size="10" letter-spacing="3">OTSUKI / 001</text><text x="848" y="54" text-anchor="end" fill="#63695f" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">AERO PULSE</text>
+</svg>
